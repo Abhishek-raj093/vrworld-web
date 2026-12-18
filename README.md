@@ -1,11 +1,11 @@
-# 🎬 Disney+
+# VR World
 
 <p align="center">
-  <img src="src/assets/Images/logo.png" alt="Disney+ logo" width="180" />
+  <img src="src/assets/logo.png" alt="VR World logo" width="180" />
 </p>
 
 <p align="center">
-<img src="public/Hero.png" alt="Disney+ Clone interface screenshot" />
+  <img src="public/Hero.png" alt="VR World landing page preview" />
 </p>
 
 <div align="center">
@@ -20,75 +20,63 @@
 
 ---
 
-## 📖 Overview
+## Overview
 
-> **Disney+ Clone** is a responsive streaming landing page inspired by Disney+. It features a trending carousel, production-house cards, category-based movie rows, and a clean dark-blue interface.
+**VR World** is a responsive virtual reality landing page built with React and Vite. It presents VR games and experiences through a modern interface with animated sections, promotional banners, feature cards, app download badges, dark mode, and a demo video popup.
 
-Built with **React 18**, **Vite 8**, **Tailwind CSS 3**, and **The Movie Database API**, the application provides a polished streaming experience on desktop and mobile devices.
+Built with **React 18**, **Vite**, **Tailwind CSS**, and **AOS**, the project provides a smooth, responsive experience across desktop and mobile devices.
 
-### 🔍 What You Can Do
+## What You Can Do
 
 | Feature | Details |
 | :--- | :--- |
-| **Browse Trending Content** | Explore trending movies and TV shows in the hero carousel |
-| **Discover Productions** | View Disney, Pixar, Marvel, Star Wars, and National Geographic cards |
-| **Watch Brand Previews** | Hover over production-house cards to play local preview videos |
-| **Explore Movie Genres** | Browse Action, Adventure, Animation, Comedy, and Crime collections |
-| **Navigate on Any Screen** | Use a responsive navigation layout on desktop and mobile |
+| Explore VR Content | Learn about VR games and virtual experiences |
+| Watch a Demo | Open the in-page video popup |
+| Browse Features | View the platform's key feature cards |
+| Switch Themes | Toggle between light and dark modes |
+| Download the App | View App Store and Google Play download sections |
+| Navigate on Any Screen | Use responsive desktop and mobile layouts |
 
-### 🧭 How It Works
+## How It Works
 
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>🎬 1. Discover</h3>
-      <p>Open the page and explore the trending movie and TV carousel.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🏰 2. Explore Brands</h3>
-      <p>Hover over production-house cards to reveal branded preview videos.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🍿 3. Browse Genres</h3>
-      <p>Scroll through genre collections and discover available movies.</p>
-    </td>
-  </tr>
-</table>
+| Step | Description |
+| :--- | :--- |
+| 1. Discover | Review the hero section and VR platform introduction |
+| 2. Explore | Browse promotional banners and platform features |
+| 3. Play a Demo | Select **See Demo** to open the video player |
+| 4. Get the App | Use the app download section for available platforms |
 
-> ⚡ **Built for a smooth experience** — React renders reusable UI sections, Tailwind CSS creates the responsive layout, and TMDB supplies the movie data.
+## Features
 
-## ✨ Features
+- Responsive navigation for desktop and mobile
+- Light and dark theme support
+- AOS scroll animations
+- VR hero presentation
+- Promotional banner sections
+- Feature highlight cards
+- App Store and Google Play download links
+- YouTube demo popup
+- Tailwind CSS gradient and responsive styling
+- Social and contact links in the footer
 
-- 📱 Responsive desktop and mobile navigation
-- 🎞️ Trending movie and TV carousel
-- 🏰 Disney, Pixar, Marvel, Star Wars, and National Geographic cards
-- ▶️ Local hover preview videos
-- 🔥 Action and adventure movie collections
-- 🎭 Genre-based movie rows
-- 🖼️ Portrait and landscape movie cards
-- ↔️ Horizontal scrolling with carousel controls
-- 🌙 Consistent dark streaming-platform visual theme
-- 🧩 Reusable React components
+## Tech Stack
 
-## 🛠️ Tech Stack
+- React 18
+- Vite
+- Tailwind CSS 3
+- PostCSS
+- Autoprefixer
+- AOS
+- React Icons
+- JavaScript and JSX
 
-- ⚛️ React 18
-- ⚡ Vite
-- 🎨 Tailwind CSS 3
-- 🧰 PostCSS
-- 🎯 React Icons
-- 🌐 Axios
-- 🟨 JavaScript and JSX
-- 🎥 The Movie Database (TMDB) API
+## Getting Started
 
-## 🚀 Getting Started
-
-### 📋 Prerequisites
+### Prerequisites
 
 - Node.js 18 or newer
 - npm
-- A modern browser such as Chrome, Edge, Firefox, or Safari
-- Visual Studio Code or another code editor
+- A modern browser
 
 Check the installed versions:
 
@@ -97,17 +85,17 @@ node --version
 npm --version
 ```
 
-### 📂 Open the Project
+### Open the Project
 
 ```bash
-cd D:\Disney
+cd D:\vrworld-web
 ```
 
-The project can also be opened directly through Visual Studio Code.
+The project can also be opened directly in Visual Studio Code.
 
-### 📦 Install Dependencies
+### Install Dependencies
 
-Install the exact dependency versions in `package-lock.json`:
+Install the exact dependency versions from `package-lock.json`:
 
 ```bash
 npm ci
@@ -119,7 +107,7 @@ Use `npm install` instead when adding or updating packages:
 npm install
 ```
 
-### ▶️ Run the Development Server
+### Run the Development Server
 
 ```bash
 npm run dev
@@ -127,7 +115,7 @@ npm run dev
 
 Open the local URL printed by Vite, usually `http://localhost:5173`.
 
-Vite automatically reloads the page whenever source files change. Press `Ctrl+C` to stop the server.
+Press `Ctrl+C` to stop the development server.
 
 To use another port:
 
@@ -135,7 +123,7 @@ To use another port:
 npm run dev -- --port 3000
 ```
 
-### 🏗️ Build for Production
+### Build for Production
 
 ```bash
 npm run build
@@ -143,152 +131,118 @@ npm run build
 
 The production files are generated in the `dist` directory.
 
-### 👀 Preview the Production Build
+### Preview the Production Build
 
 ```bash
 npm run preview
 ```
 
-## 🔑 TMDB API Configuration
-
-The TMDB configuration is currently stored in `src/Services/GlobalApi.jsx`.
-
-For a production project, move the API key to a Vite environment variable:
-
-1. Create a `.env` file in the project root:
-
-   ```env
-   VITE_TMDB_API_KEY=your_tmdb_api_key
-   VITE_TMDB_BASE_URL=https://api.themoviedb.org/3
-   ```
-
-2. Update `GlobalApi.jsx` to read `import.meta.env.VITE_TMDB_API_KEY`.
-
-> ⚠️ Never commit real or restricted credentials to source control.
-
-## 🖥️ Local Preview
-
-After starting the development server, open `http://localhost:5173` in a browser. Confirm that the navigation, hero carousel, production-house cards, genre collections, and responsive layout all render correctly.
-
-Before finishing changes, run:
-
-```bash
-npm run build
-```
-
-## 🔗 Available Sections
+## Available Sections
 
 | Section | Component | Description |
 | :--- | :--- | :--- |
-| `Navigation` | `Header.jsx` | Disney+ logo and responsive navigation controls |
-| `Trending Carousel` | `Slider.jsx` | Trending movies and TV shows |
-| `Production Houses` | `ProductionHouse.jsx` | Brand cards with preview videos |
-| `Genre Collections` | `GenreMovieList.jsx` | Genre names and grouped movie lists |
-| `Movie Lists` | `MovieList.jsx` | Horizontal movie carousel controls |
-| `Movie Cards` | `MovieCard.jsx` | Portrait movie posters |
-| `Feature Cards` | `HrMovieCard.jsx` | Wide movie artwork and titles |
+| Navigation | `Navbar.jsx` | Logo, menu links, mobile navigation, and theme toggle |
+| Hero | `Hero.jsx` | Main VR platform introduction |
+| Quote | `Quotes.jsx` | Featured virtual reality quote |
+| Promotional Banner | `Banner.jsx` | VR movie promotion |
+| Secondary Banner | `Banner2.jsx` | Additional VR platform promotion |
+| Features | `Features.jsx` | Platform feature cards |
+| App Download | `AppStore.jsx` | App Store and Google Play buttons |
+| Footer | `Footer.jsx` | Contact details and navigation links |
+| Demo Player | `PopupPlayer.jsx` | YouTube demo popup |
 
-## 🎨 Customization
+## Customization
 
-- Update theme colors and background values in `src/index.css`.
-- Change Tailwind utilities directly in the React components.
-- Replace brand artwork in `src/assets/Images/`.
-- Replace preview videos in `src/assets/Videos/`.
-- Update the app composition in `src/App.jsx`.
-- Update the genre list in `src/Constant/GenresList.jsx`.
-- Change TMDB requests in `src/Services/GlobalApi.jsx`.
-- Replace the preview screenshot at `public/Hero.png`.
+- Update global colors and fonts in `src/index.css`.
+- Change the main page composition in `src/App.jsx`.
+- Update the hero content and image in `src/Components/Hero/Hero.jsx`.
+- Update promotional sections in `src/Components/Banner/`.
+- Add or edit feature cards in `src/Components/Features/Features.jsx`.
+- Update app download buttons in `src/Components/AppStore/AppStore.jsx`.
+- Replace images in `src/assets/`.
+- Update navigation links in `src/Components/Navbar/Navbar.jsx`.
+- Update footer content in `src/Components/Footer/Footer.jsx`.
 
-## 🌐 Browser Support
+## Browser Support
 
-- 🌐 Google Chrome
-- 🔷 Microsoft Edge
-- 🦊 Mozilla Firefox
-- 🧭 Safari
-- ⚙️ Other modern browsers with ES module support
+- Google Chrome
+- Microsoft Edge
+- Mozilla Firefox
+- Safari
+- Other modern browsers with ES module support
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
-> 💡 **Quick tip:** Check the terminal and browser console first. Most setup issues are related to dependencies, ports, asset paths, API responses, or network connectivity.
+### Dependencies Cannot Be Installed
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📦 Dependencies Cannot Be Installed</h3>
-      <p><strong>Symptoms:</strong> npm reports missing packages or exits with installation errors.</p>
-      <p><strong>Try this:</strong></p>
-      <p>Confirm that Node.js and npm are installed, open the terminal inside the project folder, and reinstall the dependencies using the package lock file.</p>
-      <p>Also remove an interrupted <code>node_modules</code> folder before retrying.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚪 Port 5173 Is Already in Use</h3>
-      <p><strong>Symptoms:</strong> Vite cannot start on the default local address.</p>
-      <p><strong>Try this:</strong></p>
-      <p>Start the development server with port 3000 instead. Open <code>http://localhost:3000</code>, or use the alternate URL printed in the terminal.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖼️ Images Do Not Load</h3>
-      <p><strong>Symptoms:</strong> Blank image areas or broken asset icons appear in the page.</p>
-      <p><strong>Check these items:</strong></p>
-      <ul>
-        <li>Imported asset paths match files in <code>src/assets/</code>.</li>
-        <li>File and directory capitalization is exact.</li>
-        <li>Vite is restarted after moving or renaming assets.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎬 Movies Do Not Appear</h3>
-      <p><strong>Symptoms:</strong> The carousel or genre rows remain empty.</p>
-      <p><strong>Check these items:</strong></p>
-      <ul>
-        <li>The TMDB API key is valid.</li>
-        <li>The browser has network access to TMDB.</li>
-        <li>The browser console does not contain a request error.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+Confirm that Node.js and npm are installed, open the terminal in the project folder, and reinstall dependencies:
 
-### ✅ Setup Health Checklist
+```bash
+npm ci
+```
+
+If installation is interrupted, remove `node_modules` and retry.
+
+### Port 5173 Is Already in Use
+
+Start Vite with another port:
+
+```bash
+npm run dev -- --port 3000
+```
+
+Open `http://localhost:3000`, or use the alternate URL printed by Vite.
+
+### Images Do Not Load
+
+- Confirm that imported paths match files in `src/assets/`.
+- Check that file and directory capitalization is exact.
+- Restart Vite after moving or renaming assets.
+
+### Demo Video Does Not Open
+
+- Check the browser console for iframe or network errors.
+- Confirm that the browser allows embedded YouTube content.
+- Verify the demo URL in `src/Components/PopupPlayer/PopupPlayer.jsx`.
+
+## Setup Health Checklist
 
 | Check | Expected Result |
 | :--- | :--- |
-| 🟢 Node.js | Installed and available in the terminal |
-| 🟢 npm | Installed with Node.js |
-| 🟢 Dependencies | `node_modules/` is created successfully |
-| 🟢 Development Server | Vite prints a local URL |
-| 🟢 Browser Page | Logo, carousel, cards, and genre rows are visible |
-| 🟢 Production Build | `npm run build` finishes successfully |
+| Node.js | Installed and available in the terminal |
+| npm | Installed with Node.js |
+| Dependencies | `node_modules/` is created successfully |
+| Development Server | Vite prints a local URL |
+| Browser Page | Logo, hero, banners, features, and footer are visible |
+| Production Build | `npm run build` finishes successfully |
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
-Disney/
+vrworld-web/
 ├── public/
 │   ├── Hero.png
 │   └── vite.svg
 ├── src/
 │   ├── assets/
-│   │   ├── Images/
-│   │   ├── Videos/
-│   │   └── react.svg
-│   ├── Componets/
-│   │   ├── Header.jsx
-│   │   ├── HeaderItem.jsx
-│   │   ├── Slider.jsx
-│   │   ├── ProductionHouse.jsx
-│   │   ├── GenreMovieList.jsx
-│   │   ├── MovieList.jsx
-│   │   ├── MovieCard.jsx
-│   │   └── HrMovieCard.jsx
-│   ├── Constant/
-│   │   └── GenresList.jsx
-│   ├── Services/
-│   │   └── GlobalApi.jsx
+│   │   ├── banner1.png
+│   │   ├── banner2.png
+│   │   ├── hero.png
+│   │   ├── logo.png
+│   │   └── website/
+│   │       ├── app_store.png
+│   │       ├── play_store.png
+│   │       └── green-bg.jpg
+│   ├── Components/
+│   │   ├── Navbar/
+│   │   ├── Hero/
+│   │   ├── Quotes/
+│   │   ├── Banner/
+│   │   ├── Features/
+│   │   ├── AppStore/
+│   │   ├── Footer/
+│   │   └── PopupPlayer/
 │   ├── App.jsx
-│   ├── App.css
 │   ├── index.css
 │   └── main.jsx
 ├── package.json
@@ -297,44 +251,20 @@ Disney/
 └── README.md
 ```
 
-## 🗺️ Roadmap
+## Scripts
 
-| Status | Planned Enhancement |
-| :---: | :--- |
-| 🟢 | Improve keyboard and touch navigation |
-| 🟢 | Replace placeholder profile artwork |
-| 🟡 | Implement working search |
-| 🟡 | Add movie details and watch pages |
-| 🟡 | Add authenticated watch lists |
-| 🔵 | Move TMDB requests behind an environment-safe backend |
-| 🔵 | Add automated component and end-to-end tests |
-
-<div align="center">
-
-**🟢 Ready to build • 🟡 In exploration • 🔵 Planned for the future**
-
-</div>
-
-## 📝 Development Notes
-
-> A lightweight, component-driven streaming interface built to stay simple, responsive, and easy to extend.
-
-| Area | Implementation |
+| Command | Description |
 | :--- | :--- |
-| 🎬 **Content** | Trending and genre content is fetched from TMDB |
-| 🎨 **Design System** | Tailwind CSS defines layouts, spacing, breakpoints, and typography |
-| 🖼️ **Assets** | Brand logos, character imagery, and preview videos are stored locally |
-| 📱 **Responsive Layout** | Tailwind breakpoints reorganize content across screen sizes |
-| 🧩 **Architecture** | Major page areas are separated into reusable React components |
-| 🔌 **Integration** | Movie data is loaded directly through Axios from TMDB |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Create a production build |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
 
-<div align="center">
+## Development Notes
 
-**Fast ⚡ • Modular 🧩 • Responsive 📱 • Easy to customize 🎨**
-
-</div>
-
-## 🙏 Credits
-
-- Movie and TV data supplied by [The Movie Database (TMDB)](https://www.themoviedb.org/)
-- Disney, Pixar, Marvel, Star Wars, and National Geographic names and logos belong to their respective owners
+- The application is composed of reusable React components.
+- Tailwind CSS utilities control layout, spacing, typography, and breakpoints.
+- AOS initializes page entrance animations in `App.jsx`.
+- Theme preference is stored in local storage.
+- The demo popup is controlled by React state.
+- Image assets are stored locally in `src/assets/` and `public/`.
