@@ -1,6 +1,5 @@
 # 🎮 VR World
 
-
 <p align="center">
   <img src="public/Hero.png" alt="VR World interface screenshot" />
 </p>
