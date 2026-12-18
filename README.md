@@ -1,10 +1,6 @@
 # 🎮 VR World
 
 <p align="center">
-  <img src="src/assets/logo.png" alt="VR World logo" width="180" />
-</p>
-
-<p align="center">
   <img src="public/Hero.png" alt="VR World interface screenshot" />
 </p>
 
